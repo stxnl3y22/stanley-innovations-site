@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stanley Innovations | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a href="index.html">Stanley Innovations</a>
+
+    <button id="menu-toggle" type="button" aria-expanded="false">
+      Menu
+    </button>
+
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="subjects.html">Study Paths</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Welcome to Stanley Innovations</h1>
+      <p>Choose a subject and start learning.</p>
+      <a href="subjects.html">Explore Study Paths</a>
+    </section>
+
+    <section>
+      <h2>Contact Us</h2>
+
+      <form id="contact-form" novalidate>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">What would you like to learn?</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Send</button>
+        <p id="form-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+  <p>&copy; 2026 Stanley Innovations</p>
+
+  <a href="https://www.knust.edu.gh">
+    Visit KNUST Website
+  </a>
+</footer>

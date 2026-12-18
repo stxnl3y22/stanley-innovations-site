@@ -1,0 +1,156 @@
+/* Basic styles used across both pages */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #20332d;
+  background-color: #f5f7f2;
+}
+
+header,
+footer {
+  padding: 1rem 5%;
+  background-color: #173f35;
+  color: white;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+header > a {
+  color: white;
+  font-size: 1.25rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+main {
+  width: min(100% - 2rem, 1000px);
+  margin: 2rem auto;
+}
+
+main > section:first-child {
+  padding: 2rem;
+  border-radius: 12px;
+  background-color: #e4efdf;
+}
+
+h1 {
+  line-height: 1.2;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.subject-card {
+  padding: 1.5rem;
+  border: 1px solid #d5dfd4;
+  border-radius: 12px;
+  background-color: white;
+}
+
+form {
+  display: grid;
+  gap: 0.6rem;
+  max-width: 550px;
+  margin-top: 1rem;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #9aaa9d;
+  border-radius: 6px;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button,
+main section > a {
+  width: fit-content;
+  padding: 0.7rem 1rem;
+  border: 0;
+  border-radius: 6px;
+  background-color: #267354;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button:hover,
+main section > a:hover {
+  background-color: #174d39;
+}
+
+footer {
+  text-align: center;
+}
+
+/* Adjust the layout for phones and smaller screens */
+@media (max-width: 600px) {
+  header {
+    flex-wrap: wrap;
+  }
+
+  #menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  nav.nav-open {
+    display: flex;
+  }
+
+  .subject-grid {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    margin: 1rem auto;
+  }
+}
