@@ -10,49 +10,74 @@
 <body>
   <header>
     <a href="index.html">Stanley Innovations</a>
-
-    <button id="menu-toggle" type="button" aria-expanded="false">
-      Menu
-    </button>
-
+    <button id="menu-toggle" type="button" aria-expanded="false">Menu</button>
     <nav id="main-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="subjects.html">Study Paths</a>
     </nav>
   </header>
-
   <main>
-    <section>
+    <section id="paths">
       <h1>Choose your study path</h1>
-      <p>Select a subject to explore.</p>
+      <p>Select a subject to read its lesson.</p>
     </section>
-
     <section class="subject-grid" aria-label="Available subjects">
       <article class="subject-card">
         <h2>Science</h2>
         <p>Explore living things, the Earth, and how things work.</p>
+        <a href="#science-lesson">Read Science lesson</a>
       </article>
-
       <article class="subject-card">
         <h2>Maths</h2>
         <p>Practise numbers, shapes, and problem-solving.</p>
+        <a href="#maths-lesson">Read Maths lesson</a>
       </article>
-
       <article class="subject-card">
         <h2>English</h2>
         <p>Build your reading, writing, and vocabulary skills.</p>
+        <a href="#english-lesson">Read English lesson</a>
       </article>
-
       <article class="subject-card">
         <h2>Music</h2>
         <p>Discover rhythm, instruments, and musical ideas.</p>
+        <a href="#music-lesson">Read Music lesson</a>
+      </article>
+    </section>
+    <section aria-labelledby="lessons-title">
+      <h2 id="lessons-title">Study lessons</h2>
+      <article class="subject-card" id="science-lesson">
+        <h3>Science · The water cycle</h3>
+        <p>The Sun heats water, causing it to evaporate. Water vapour cools and condenses into clouds. Rain then returns water to the ground.</p>
+        <p><strong>Try it</strong> What is the name of the process that forms clouds?</p>
+        <details><summary>Show answer</summary>Condensation.</details>
+        <a href="#paths">Back to study paths</a>
+      </article>
+      <article class="subject-card" id="maths-lesson">
+        <h3>Maths · Fractions</h3>
+        <p>A fraction represents equal parts of a whole. For example, 3/4 means three out of four equal parts.</p>
+        <p><strong>Try it</strong> What is 1/2 + 1/4?</p>
+        <details><summary>Show answer</summary>3/4, because 1/2 equals 2/4.</details>
+        <a href="#paths">Back to study paths</a>
+      </article>
+      <article class="subject-card" id="english-lesson">
+        <h3>English · Complete sentences</h3>
+        <p>A complete sentence expresses a full thought. It usually has a subject and a verb, such as “The bird flew.”</p>
+        <p><strong>Try it</strong> Identify the subject and verb in “Ama reads books.”</p>
+        <details><summary>Show answer</summary>Ama is the subject and reads is the verb.</details>
+        <a href="#paths">Back to study paths</a>
+      </article>
+      <article class="subject-card" id="music-lesson">
+        <h3>Music · Beat and rhythm</h3>
+        <p>The beat is the steady pulse in music. Rhythm is the pattern of sounds and rests played over that pulse.</p>
+        <p><strong>Try it</strong> Tap a steady beat, then clap a different pattern over it.</p>
+        <details><summary>What to notice</summary>The beat stays steady while the rhythm changes.</details>
+        <a href="#paths">Back to study paths</a>
       </article>
     </section>
   </main>
-<footer>
-  <p>&copy; 2026 Stanley Innovations</p>
-
-  <a href="https://www.knust.edu.gh">
-    Visit KNUST Website
-  </a>
-</footer>
+  <footer>
+    <p>&copy; 2026 Stanley Innovations</p>
+    <a href="https://www.knust.edu.gh">Visit KNUST Website</a>
+  </footer>
+</body>
+</html>
